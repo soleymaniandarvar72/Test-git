@@ -1,2 +1,1 @@
-# Test-git
-test-git
+git remote and origin https://github.com
